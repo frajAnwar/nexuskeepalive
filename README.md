@@ -28,4 +28,4 @@ The scripts are pre-configured to ping `https://nexusclub.live` every 10 minutes
 
 ## Deployment Options
 
-For 24/7 uptime when your computer is off, see the deployment options in the README.
+For 24/7 uptime when your computer is off, see the deployment options in the README."# nexuskeepalive"  
