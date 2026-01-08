@@ -1,0 +1,16 @@
+# Railway Deployment Configuration
+
+This project can also be deployed to Railway, which offers a free tier without requiring payment information.
+
+## Files for Railway Deployment
+
+### 1. Create a railway.json configuration file:
+{
+  "build": {
+    "builder": "NIXPACKS"
+  },
+  "deploy": {
+    "restartPolicyType": "ON_FAILURE",
+    "restartPolicyMaxRetries": 10
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "server-keep-alive",
+  "version": "1.0.0",
+  "description": "A simple script to keep a server awake by periodically pinging it",
+  "main": "keep_alive.js",
+  "scripts": {
+    "start": "node keep_alive.js",
+    "dev": "node keep_alive.js"
+  },
+  "keywords": ["keep-alive", "server", "ping", "uptime"],
+  "author": "Server Keeper",
+  "license": "MIT"
+}
